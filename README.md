@@ -5,15 +5,14 @@ Hands-on Governance, Risk and Compliance (GRC) projects built for a fictional co
 > **Note:** MN Technologies is a fictional company created for self-study. All data, scenarios and names are illustrative.
 
 ## Projects
-
-| # | Project | Framework / Method | Folder |
-|---|---------|--------------------|--------|
-| 1 | Enterprise Risk Register | 5x5 likelihood x impact matrix | [01-risk-register](./01-risk-register) |
-| 2 | ISO 27001 Gap Analysis | ISO/IEC 27001 | [02-iso-27001-gap-analysis](./02-iso-27001-gap-analysis) |
-| 3 | Statement of Applicability (SoA) | ISO/IEC 27001 Annex A | [03-statement-of-applicability](./03-statement-of-applicability) |
-| 4 | DPDP Compliance Gap Assessment | India DPDP Act | [04-dpdp-gap-assessment](./04-dpdp-gap-assessment) |
-| 5 | Access Control Policy | ISO 27001 aligned policy | [05-access-control-policy](./05-access-control-policy) |
-| 6 | Vendor Risk Review | Third-party risk assessment | [06-vendor-risk-review](./06-vendor-risk-review) |
+| # | Project | Framework / Method | File |
+|---|---------|--------------------|------|
+| 1 | Enterprise Risk Register | 5x5 likelihood x impact matrix | [01-risk-register.xlsx](./01-risk-register.xlsx) |
+| 2 | ISO 27001 Gap Analysis | ISO/IEC 27001 | [02-iso-27001-gap-analysis.xlsx](./02-iso-27001-gap-analysis.xlsx) |
+| 3 | Statement of Applicability (SoA) | ISO/IEC 27001 Annex A | [03-statement-of-applicability.xlsx](./03-statement-of-applicability.xlsx) |
+| 4 | DPDP Compliance Gap Assessment | India DPDP Act | [04-dpdp-gap-assessment.xlsx](./04-dpdp-gap-assessment.xlsx) |
+| 5 | Access Control Policy | ISO 27001 aligned policy | [05-access-control-policy.docx](./05-access-control-policy.docx) |
+| 6 | Vendor Risk Review | Third-party risk assessment | [06-vendor-risk-review.xlsx](./06-vendor-risk-review.xlsx) |
 
 ## Skills Demonstrated
 
