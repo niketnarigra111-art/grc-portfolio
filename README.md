@@ -26,7 +26,7 @@ Hands-on Governance, Risk and Compliance (GRC) projects built for a fictional co
 
 ## Certifications
 
-CompTIA Network+, CompTIA Security+, TryHackMe SOC Level 1 [add others, e.g. ISC2 CC or Google Cybersecurity Certificate once earned]
+CompTIA Network+, CompTIA Security+, TryHackMe SOC Level 1
 
 ## About
 
